@@ -564,7 +564,7 @@ requires-dist = [{ name = "typer", specifier = ">=0.26.8" }]
 [package.metadata.requires-dev]
 build = [{ name = "hatch", specifier = ">=1.18.2" }]
 dev = [
-    { name = "mutmut", specifier = ">=3.8.1" },
+    { name = "mutmut", specifier = ">=3.9.0" },
     { name = "prek", specifier = ">=0.5.12" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "pytest-cov", specifier = ">=7.1.0" },
@@ -575,7 +575,7 @@ dev = [
 ]
 docs = [
     { name = "mkdocstrings-python", specifier = ">=2.0.11" },
-    { name = "zensical", specifier = ">=0.1.3" },
+    { name = "zensical", specifier = ">=0.1.4" },
 ]
 release = [{ name = "git-cliff", specifier = ">=2.14.2" }]
 
